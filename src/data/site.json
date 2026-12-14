@@ -1,0 +1,255 @@
+{
+  "folder": "HomeFurniture",
+  "slug": "home-furniture",
+  "brand": "HEARTH & FORM",
+  "niche": "Home & furniture",
+  "slogan": "Make room for living.",
+  "line": "Furniture and objects that make every corner feel like home.",
+  "about": "Hearth & Form is a fictional homewares store for warm rooms, quiet materials, and objects worth keeping.",
+  "tone": "editorial",
+  "colors": [
+    "#f5f2eb",
+    "#29302a",
+    "#7b8b6a",
+    "#e3e6d8"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Seating",
+      "slug": "seating",
+      "image": "/media/category-0.svg",
+      "description": "Explore our seating edit."
+    },
+    {
+      "name": "Lighting",
+      "slug": "lighting",
+      "image": "/media/category-1.svg",
+      "description": "Explore our lighting edit."
+    },
+    {
+      "name": "Textiles",
+      "slug": "textiles",
+      "image": "/media/category-2.svg",
+      "description": "Explore our textiles edit."
+    },
+    {
+      "name": "Tables",
+      "slug": "tables",
+      "image": "/media/category-3.svg",
+      "description": "Explore our tables edit."
+    },
+    {
+      "name": "Storage",
+      "slug": "storage",
+      "image": "/media/category-4.svg",
+      "description": "Explore our storage edit."
+    },
+    {
+      "name": "Decor",
+      "slug": "decor",
+      "image": "/media/category-5.svg",
+      "description": "Explore our decor edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Arc Lounge Chair",
+      "slug": "arc-lounge-chair",
+      "category": "seating",
+      "price": 449,
+      "oldPrice": 539,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered arc lounge chair for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Linen Accent Stool",
+      "slug": "linen-accent-stool",
+      "category": "seating",
+      "price": 159,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered linen accent stool for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Orb Table Lamp",
+      "slug": "orb-table-lamp",
+      "category": "lighting",
+      "price": 129,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered orb table lamp for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Ridge Floor Light",
+      "slug": "ridge-floor-light",
+      "category": "lighting",
+      "price": 219,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered ridge floor light for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Woven Throw",
+      "slug": "woven-throw",
+      "category": "textiles",
+      "price": 89,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered woven throw for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cloud Cushion Pair",
+      "slug": "cloud-cushion-pair",
+      "category": "textiles",
+      "price": 72,
+      "oldPrice": 86,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered cloud cushion pair for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Round Oak Side Table",
+      "slug": "round-oak-side-table",
+      "category": "tables",
+      "price": 189,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered round oak side table for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Everyday Dining Table",
+      "slug": "everyday-dining-table",
+      "category": "tables",
+      "price": 699,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered everyday dining table for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Modular Shelf",
+      "slug": "modular-shelf",
+      "category": "storage",
+      "price": 349,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered modular shelf for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Entry Console",
+      "slug": "entry-console",
+      "category": "storage",
+      "price": 299,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered entry console for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Stoneware Vase",
+      "slug": "stoneware-vase",
+      "category": "decor",
+      "price": 54,
+      "oldPrice": 65,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered stoneware vase for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Wooden Wall Mirror",
+      "slug": "wooden-wall-mirror",
+      "category": "decor",
+      "price": 118,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered wooden wall mirror for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
